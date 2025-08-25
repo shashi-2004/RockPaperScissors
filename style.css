@@ -1,0 +1,163 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+.container {
+  width: 90%;       /* shrink nicely on mobile */
+  max-width: 500px; /* don’t stretch too wide on desktop */
+  margin: auto;     /* center it */
+}
+h1 {
+  font-size: 2rem;
+}
+
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.5rem;
+  }
+}
+
+.choice img {
+  width: 80px;
+  height: 80px;
+}
+
+@media (max-width: 600px) {
+  .choice img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background: #f0f0f0;
+    color: black;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Dark mode */
+body.dark {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+
+    background: #121212;
+    color: white;
+}
+
+h1{
+    background-color: #081b31;
+    color: white;
+    height: 5rem;
+    text-align: center;
+    line-height: 5rem;
+}
+.choice{
+    height: 160px;
+    width:160px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+
+}
+.choice:hover{
+    opacity: 50%;
+    cursor: pointer;
+    background-color: #081b31;
+    
+    
+
+}
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 70%;
+    z-index: 1;
+}
+.choices{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 5rem;
+
+}
+.score-board{
+    margin-top: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+    gap: 5rem;
+
+
+}
+#user-score,#Ai-score{
+    font-size: 4rem;
+}
+.msg-continer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 3rem;
+}
+#msg{
+
+    background-color: #081b31;
+    color: white;
+    height:2rem;
+    
+    display: inline;
+    padding: 1rem;
+    border-radius: 1rem;
+
+}
+.choice.win {
+    animation: highlightWin 1s ease-in-out forwards;
+}
+
+@keyframes highlightWin {
+    0% {
+        transform: scale(1);
+        box-shadow: 0 0 0 gold;
+    }
+    50% {
+        transform: scale(1.1);
+        box-shadow: 0 0 1.5rem gold;
+    }
+    100% {
+        transform: scale(1);
+        box-shadow: 0 0 0 gold;
+    }
+}
+
+#theme-toggle {
+    position: fixed;       /* Keeps it in place while scrolling */
+    top: 1rem;             /* Distance from the top */
+    right: 2rem;           /* Distance from the right */
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 0.5rem;
+    background-color: #081b31;
+    color: white;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 1000;         /* Keeps it above other elements */
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* body.dark-mode #theme-toggle {
+    background-color: #f0f0f0;
+    color: #111; */
+/* } */
+
